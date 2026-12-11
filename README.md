@@ -1,7 +1,7 @@
 | [Avatar](https://github.com/630Dev.png) | **630Dev** • **Tinkerer, Systems & AI-Assisted Builder** |
 | :---: | :--- |
 | | Exploring Linux environments, open-source router firmware, hardware diagnostics, and self-hosted setups. I rely heavily on AI-assisted workflows (vibecoding) to prototype scripts, automate tasks, and solve practical system problems—alongside a background in Hackintosh bootloader and kernel-level macOS bring-up on x86 hardware. |
-| | [GitHub](https://github.com/630Dev) • [Website](https://630dev-server.online) |
+| | [GitHub](https://github.com/630Dev) |
 
 ---
 
